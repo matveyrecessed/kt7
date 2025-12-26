@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MousePro - Компьютерные мыши</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">Mouse<span>Pro</span></a>
+                <div class="nav-menu">
+                    <a href="#home">Главная</a>
+                    <a href="#models">Модели</a>
+                    <a href="#features">Особенности</a>
+                    <a href="#reviews">Отзывы</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <button class="menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Идеальная мышь для любой задачи</h1>
+                    <p>Высокая точность, эргономичный дизайн и надежность в каждой модели</p>
+                    <a href="#models" class="btn">Выбрать модель</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Профессиональная мышь">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция моделей -->
+    <section id="models" class="models">
+        <div class="container">
+            <h2 class="section-title">Популярные модели</h2>
+            <p class="section-subtitle">Выберите подходящую для ваших нужд</p>
+            
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Игровая мышь">
+                    </div>
+                    <h3>Pro Gaming</h3>
+                    <p>Высокая точность 16000 DPI, 8 кнопок, RGB подсветка</p>
+                    <div class="price">4 999 ₽</div>
+                    <a href="#" class="model-btn">Подробнее</a>
+                </div>
+                
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Беспроводная мышь">
+                    </div>
+                    <h3>Wireless Pro</h3>
+                    <p>Беспроводная, до 6 месяцев работы, Bluetooth 5.0</p>
+                    <div class="price">3 499 ₽</div>
+                    <a href="#" class="model-btn">Подробнее</a>
+                </div>
+                
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1575908539614-3072d1488c01?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Эргономичная мышь">
+                    </div>
+                    <h3>Ergo Comfort</h3>
+                    <p>Эргономичный дизайн, для долгой работы, защита от усталости</p>
+                    <div class="price">2 799 ₽</div>
+                    <a href="#" class="model-btn">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция особенностей -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Ключевые особенности</h2>
+<p class="section-subtitle">Что делает наши мыши особенными</p>
+            
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Высокая точность</h3>
+                    <p>Сенсоры до 26000 DPI для идеального контроля</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Быстрый отклик</h3>
+                    <p>Задержка менее 1 мс для мгновенной реакции</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-paper"></i>
+                    </div>
+                    <h3>Эргономика</h3>
+                    <p>Дизайн, снижающий нагрузку на руку</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h3>Долгая работа</h3>
+                    <p>До 100 часов без подзарядки</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция отзывов -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <p class="section-subtitle">Что говорят пользователи</p>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-text">
+                        <p>Лучшая игровая мышь, которую я использовал. Точность на высшем уровне.</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-name">Алексей Г.</div>
+                        <div class="author-role">Киберспортсмен</div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-text">
+                        <p>Работаю за компьютером 10 часов в день. Эта мышь спасла моё запястье.</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-name">Марина С.</div>
+                        <div class="author-role">Дизайнер</div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-text">
+                        <p>Батарея держит больше месяца при ежедневном использовании. Очень доволен.</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-name">Дмитрий П.</div>
+                        <div class="author-role">Программист</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2>Остались вопросы?</h2>
+                    <p>Свяжитесь с нами, и мы поможем выбрать идеальную мышь</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+7 (999) 123-45-67</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@mousepro.ru</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Москва, ул. Техническая, 15</span>
+</div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Ваше сообщение" rows="4"></textarea>
+                        <button type="submit" class="btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Mouse<span>Pro</span></div>
+                <p>Компьютерные мыши для профессионалов с 2020 года</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="copyright">
+                    © 2023 MousePro. Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
